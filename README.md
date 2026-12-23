@@ -11,13 +11,14 @@ published here.
 
 ## Install
 
-The first version is not out yet. Installers will be published in
-[Releases](https://github.com/klima-open-source/klimundo-releases/releases), where
-[Klima Hub](https://github.com/klima-open-source/klima-hub) gets them.
+Download it from [Releases](https://github.com/klima-open-source/klimundo-releases/releases). For now
+there is only a test version for Windows. Its installer is not signed, so Windows may warn before
+opening it. Klimundo will also be available in
+[Klima Hub](https://github.com/klima-open-source/klima-hub).
 
 | System | File |
 |---|---|
-| macOS (Apple silicon and Intel) | `klimundo-<version>-macos-universal.dmg` |
+| macOS (Apple silicon and Intel) | `klimundo-<version>-macos-universal.dmg` (not published yet) |
 | Windows (64-bit) | `klimundo-<version>-windows-x64.msi` |
 
 Each release includes `SHA256SUMS.txt` to check the downloads.
