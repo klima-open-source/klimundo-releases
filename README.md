@@ -18,6 +18,6 @@ The first version is not out yet. Installers will be published in
 | System | File |
 |---|---|
 | macOS (Apple silicon and Intel) | `klimundo-<version>-macos-universal.dmg` |
-| Windows (64-bit) | `klimundo-<version>-windows-x86_64.msi` |
+| Windows (64-bit) | `klimundo-<version>-windows-x64.msi` |
 
 Each release includes `SHA256SUMS.txt` to check the downloads.
